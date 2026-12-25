@@ -1,7 +1,11 @@
 <div align="center">
-<img style="border:#7D5F45;" src="https://github.com/satyam2006-cmd/satyam2006-cmd/blob/main/github-header-banner.png"></img>
+  <a href="https://satyambhagat.is-a.dev" target="_blank">
+    <img
+      src="https://github.com/satyam2006-cmd/satyam2006-cmd/blob/main/github-header-banner.png"
+      style="border: 1px solid #7D5F45;"
+    />
+  </a>
 </div>
-
 <div align="center">
 
 <a href="https://github.com/satyam2006-cmd">
